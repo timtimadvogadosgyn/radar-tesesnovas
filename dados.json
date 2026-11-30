@@ -1,10 +1,12 @@
 {
   "meta": {
-    "geradoEm": "28/11/2026, 11:20:23",
+    "geradoEm": "30/11/2026, 11:18:05",
     "total": 389,
     "prioritarios": 8,
     "tribunaisVazios": [
-      "TJTO"
+      "TJGO",
+      "TJTO",
+      "TRF1"
     ],
     "porTribunal": {
       "TRF1": 11,
@@ -51,7 +53,8 @@
       "trilha": "Servidores federais",
       "prioridade": true,
       "fase": "Execução (coletiva)",
-      "score": 414
+      "score": 414,
+      "stale": true
     },
     {
       "numero": "10673473320264013500",
@@ -80,7 +83,8 @@
       "trilha": "Servidores federais",
       "prioridade": true,
       "fase": "Execução (coletiva)",
-      "score": 414
+      "score": 414,
+      "stale": true
     },
     {
       "numero": "10612753020264013500",
@@ -109,66 +113,8 @@
       "trilha": "Servidores federais",
       "prioridade": true,
       "fase": "Execução (coletiva)",
-      "score": 414
-    },
-    {
-      "numero": "10143272420264013502",
-      "numeroFmt": "1014327-24.2026.4.01.3502",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 119,
-      "classe": "Mandado de Segurança Coletivo",
-      "assuntos": [
-        "Federais"
-      ],
-      "assuntosTxt": "Federais",
-      "orgao": "01ª Anápolis",
-      "sistema": "PJe",
-      "ajuizadoBR": "14/10/2026",
-      "ajuizadoSort": "20261014",
-      "ultMov": "Conclusão",
-      "ultMovData": "2026-10-15",
-      "transito": false,
-      "frentes": [
-        "servidores"
-      ],
-      "trilha": "Servidores federais",
-      "prioridade": true,
-      "fase": "Conhecimento",
-      "score": 344
-    },
-    {
-      "numero": "10156059120264014300",
-      "numeroFmt": "1015605-91.2026.4.01.4300",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 119,
-      "classe": "Mandado de Segurança Coletivo",
-      "assuntos": [
-        "Cofins",
-        "PIS"
-      ],
-      "assuntosTxt": "Cofins; PIS",
-      "orgao": "01ª - Palmas",
-      "sistema": "PJe",
-      "ajuizadoBR": "19/08/2026",
-      "ajuizadoSort": "20260819",
-      "ultMov": "Remessa",
-      "ultMovData": "2026-10-27",
-      "transito": false,
-      "frentes": [
-        "servidores"
-      ],
-      "trilha": "Servidores federais",
-      "prioridade": true,
-      "fase": "Conhecimento",
-      "score": 344
+      "score": 414,
+      "stale": true
     },
     {
       "numero": "00139151720268272706",
@@ -198,6 +144,67 @@
         "consumidor"
       ],
       "trilha": "Consórcio",
+      "prioridade": true,
+      "fase": "Conhecimento",
+      "score": 344,
+      "stale": true
+    },
+    {
+      "numero": "10143272420264013502",
+      "numeroFmt": "1014327-24.2026.4.01.3502",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 119,
+      "classe": "Mandado de Segurança Coletivo",
+      "assuntos": [
+        "Federais"
+      ],
+      "assuntosTxt": "Federais",
+      "orgao": "01ª Anápolis",
+      "sistema": "PJe",
+      "ajuizadoBR": "14/10/2026",
+      "ajuizadoSort": "20261014",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-10-15",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores federais",
+      "prioridade": true,
+      "fase": "Conhecimento",
+      "score": 344,
+      "stale": true
+    },
+    {
+      "numero": "10156059120264014300",
+      "numeroFmt": "1015605-91.2026.4.01.4300",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 119,
+      "classe": "Mandado de Segurança Coletivo",
+      "assuntos": [
+        "Cofins",
+        "PIS"
+      ],
+      "assuntosTxt": "Cofins; PIS",
+      "orgao": "01ª - Palmas",
+      "sistema": "PJe",
+      "ajuizadoBR": "19/08/2026",
+      "ajuizadoSort": "20260819",
+      "ultMov": "Remessa",
+      "ultMovData": "2026-10-27",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores federais",
       "prioridade": true,
       "fase": "Conhecimento",
       "score": 344,
@@ -240,7 +247,8 @@
       "trilha": "Consórcio",
       "prioridade": true,
       "fase": "Conhecimento",
-      "score": 342
+      "score": 342,
+      "stale": true
     },
     {
       "numero": "57960376020248090174",
@@ -277,7 +285,8 @@
       "trilha": "Consórcio",
       "prioridade": true,
       "fase": "Conhecimento",
-      "score": 340
+      "score": 340,
+      "stale": true
     },
     {
       "numero": "00036686920268272740",
@@ -465,7 +474,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 55
+      "score": 55,
+      "stale": true
     },
     {
       "numero": "59630827020248090051",
@@ -502,7 +512,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 55
+      "score": 55,
+      "stale": true
     },
     {
       "numero": "54100735420238090160",
@@ -531,7 +542,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 53
+      "score": 53,
+      "stale": true
     },
     {
       "numero": "51501395920218090051",
@@ -560,7 +572,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 49
+      "score": 49,
+      "stale": true
     },
     {
       "numero": "51968272220198090125",
@@ -589,7 +602,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 45
+      "score": 45,
+      "stale": true
     },
     {
       "numero": "58726953820268090051",
@@ -618,7 +632,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "52547304420268090036",
@@ -647,7 +662,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "52046970520268090051",
@@ -676,7 +692,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "51273692920268090138",
@@ -706,7 +723,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59884519520268090051",
@@ -735,7 +753,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59843564720268090172",
@@ -764,7 +783,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59837245720268090160",
@@ -793,7 +813,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59832967720268090127",
@@ -822,7 +843,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59825595920268090132",
@@ -851,7 +873,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59823970520268090087",
@@ -880,7 +903,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59821126120268090006",
@@ -909,7 +933,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59818117620268090051",
@@ -939,7 +964,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59809313620268090164",
@@ -968,7 +994,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59786809220268090116",
@@ -997,7 +1024,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59765696020268090044",
@@ -1026,7 +1054,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59763288320268090045",
@@ -1055,7 +1084,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59755918320268090044",
@@ -1084,7 +1114,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59745499420268090174",
@@ -1113,7 +1144,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59736736120268090006",
@@ -1142,7 +1174,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59734377120268090051",
@@ -1171,7 +1204,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59734022620268090047",
@@ -1200,7 +1234,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59720623520268090051",
@@ -1229,7 +1264,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59720459620268090051",
@@ -1258,7 +1294,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59719848420268090069",
@@ -1288,7 +1325,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59712801520268090023",
@@ -1320,7 +1358,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59707311820268090051",
@@ -1349,7 +1388,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59701204520268090090",
@@ -1378,7 +1418,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59692182820268090176",
@@ -1407,7 +1448,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59686147720268090011",
@@ -1438,7 +1480,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59686067720268090051",
@@ -1467,7 +1510,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59682321220268090132",
@@ -1496,7 +1540,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59680472320268090051",
@@ -1525,7 +1570,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59678705920268090051",
@@ -1554,7 +1600,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59677250320268090051",
@@ -1583,7 +1630,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59676146720268090132",
@@ -1612,7 +1660,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59667796220268090170",
@@ -1641,7 +1690,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59661355620268090094",
@@ -1671,7 +1721,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59661317420268090011",
@@ -1700,7 +1751,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59660174020268090075",
@@ -1731,7 +1783,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59647849520268090143",
@@ -1760,7 +1813,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59645804920268090176",
@@ -1789,7 +1843,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59639610920268090051",
@@ -1818,7 +1873,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59612661920268090072",
@@ -1847,7 +1903,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59609035320268090162",
@@ -1876,7 +1933,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59589450720268090041",
@@ -1905,7 +1963,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59540387720268090044",
@@ -1934,7 +1993,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59524505220268090006",
@@ -1963,7 +2023,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59491301220268090097",
@@ -1992,7 +2053,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59486075520268090111",
@@ -2021,7 +2083,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59479077920268090111",
@@ -2050,7 +2113,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59461070220268090051",
@@ -2079,7 +2143,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59454818020268090051",
@@ -2108,7 +2173,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59434480820268090152",
@@ -2137,7 +2203,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59386796620268090148",
@@ -2166,7 +2233,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "59322325920268090149",
@@ -2195,169 +2263,8 @@
       "trilha": "Seguros",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10826594920264013500",
-      "numeroFmt": "1082659-49.2026.4.01.3500",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Índice de 28,86% Lei 8.622/1993 e 8.627/1993"
-      ],
-      "assuntosTxt": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
-      "orgao": "08ª - Goiânia",
-      "sistema": "PJe",
-      "ajuizadoBR": "04/11/2026",
-      "ajuizadoSort": "20261104",
-      "ultMov": "Recebimento",
-      "ultMovData": "2026-11-04",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10816903420264013500",
-      "numeroFmt": "1081690-34.2026.4.01.3500",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Exercício Profissional"
-      ],
-      "assuntosTxt": "Exercício Profissional",
-      "orgao": "06ª - Goiânia",
-      "sistema": "PJe",
-      "ajuizadoBR": "29/10/2026",
-      "ajuizadoSort": "20261029",
-      "ultMov": "Processo devolvido à Secretaria",
-      "ultMovData": "2026-11-05",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10781853520264013500",
-      "numeroFmt": "1078185-35.2026.4.01.3500",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Crédito Rotativo"
-      ],
-      "assuntosTxt": "Crédito Rotativo",
-      "orgao": "09ª - Goiânia",
-      "sistema": "PJe",
-      "ajuizadoBR": "22/10/2026",
-      "ajuizadoSort": "20261022",
-      "ultMov": "Recebimento",
-      "ultMovData": "2026-10-22",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10171985820264014300",
-      "numeroFmt": "1017198-58.2026.4.01.4300",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Não padronizado"
-      ],
-      "assuntosTxt": "Não padronizado",
-      "orgao": "02ª - Palmas",
-      "sistema": "PJe",
-      "ajuizadoBR": "14/09/2026",
-      "ajuizadoSort": "20260914",
-      "ultMov": "Petição",
-      "ultMovData": "2026-09-28",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10125820920264013502",
-      "numeroFmt": "1012582-09.2026.4.01.3502",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Patrimônio Histórico / Tombamento"
-      ],
-      "assuntosTxt": "Patrimônio Histórico / Tombamento",
-      "orgao": "02ª Anápolis",
-      "sistema": "PJe",
-      "ajuizadoBR": "10/09/2026",
-      "ajuizadoSort": "20260910",
-      "ultMov": "Decurso de Prazo",
-      "ultMovData": "2026-10-28",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
-    },
-    {
-      "numero": "10606128120264013500",
-      "numeroFmt": "1060612-81.2026.4.01.3500",
-      "tribunal": "TRF1",
-      "tribunalLabel": "Federal · TRF1",
-      "uf": "1ª Reg.",
-      "justica": "Federal",
-      "grau": "G1",
-      "classeCod": 65,
-      "classe": "Ação Civil Pública",
-      "assuntos": [
-        "Exercício Profissional"
-      ],
-      "assuntosTxt": "Exercício Profissional",
-      "orgao": "06ª - Goiânia",
-      "sistema": "PJe",
-      "ajuizadoBR": "20/08/2026",
-      "ajuizadoSort": "20260820",
-      "ultMov": "Decurso de Prazo",
-      "ultMovData": "2026-09-28",
-      "transito": false,
-      "frentes": [],
-      "trilha": "Outros",
-      "prioridade": false,
-      "fase": "Conhecimento",
-      "score": 44
+      "score": 44,
+      "stale": true
     },
     {
       "numero": "00238810420268272706",
@@ -11719,6 +11626,174 @@
       "stale": true
     },
     {
+      "numero": "10826594920264013500",
+      "numeroFmt": "1082659-49.2026.4.01.3500",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Índice de 28,86% Lei 8.622/1993 e 8.627/1993"
+      ],
+      "assuntosTxt": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
+      "orgao": "08ª - Goiânia",
+      "sistema": "PJe",
+      "ajuizadoBR": "04/11/2026",
+      "ajuizadoSort": "20261104",
+      "ultMov": "Recebimento",
+      "ultMovData": "2026-11-04",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
+      "numero": "10816903420264013500",
+      "numeroFmt": "1081690-34.2026.4.01.3500",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Exercício Profissional"
+      ],
+      "assuntosTxt": "Exercício Profissional",
+      "orgao": "06ª - Goiânia",
+      "sistema": "PJe",
+      "ajuizadoBR": "29/10/2026",
+      "ajuizadoSort": "20261029",
+      "ultMov": "Processo devolvido à Secretaria",
+      "ultMovData": "2026-11-05",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
+      "numero": "10781853520264013500",
+      "numeroFmt": "1078185-35.2026.4.01.3500",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Crédito Rotativo"
+      ],
+      "assuntosTxt": "Crédito Rotativo",
+      "orgao": "09ª - Goiânia",
+      "sistema": "PJe",
+      "ajuizadoBR": "22/10/2026",
+      "ajuizadoSort": "20261022",
+      "ultMov": "Recebimento",
+      "ultMovData": "2026-10-22",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
+      "numero": "10171985820264014300",
+      "numeroFmt": "1017198-58.2026.4.01.4300",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Não padronizado"
+      ],
+      "assuntosTxt": "Não padronizado",
+      "orgao": "02ª - Palmas",
+      "sistema": "PJe",
+      "ajuizadoBR": "14/09/2026",
+      "ajuizadoSort": "20260914",
+      "ultMov": "Petição",
+      "ultMovData": "2026-09-28",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
+      "numero": "10125820920264013502",
+      "numeroFmt": "1012582-09.2026.4.01.3502",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Patrimônio Histórico / Tombamento"
+      ],
+      "assuntosTxt": "Patrimônio Histórico / Tombamento",
+      "orgao": "02ª Anápolis",
+      "sistema": "PJe",
+      "ajuizadoBR": "10/09/2026",
+      "ajuizadoSort": "20260910",
+      "ultMov": "Decurso de Prazo",
+      "ultMovData": "2026-10-28",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
+      "numero": "10606128120264013500",
+      "numeroFmt": "1060612-81.2026.4.01.3500",
+      "tribunal": "TRF1",
+      "tribunalLabel": "Federal · TRF1",
+      "uf": "1ª Reg.",
+      "justica": "Federal",
+      "grau": "G1",
+      "classeCod": 65,
+      "classe": "Ação Civil Pública",
+      "assuntos": [
+        "Exercício Profissional"
+      ],
+      "assuntosTxt": "Exercício Profissional",
+      "orgao": "06ª - Goiânia",
+      "sistema": "PJe",
+      "ajuizadoBR": "20/08/2026",
+      "ajuizadoSort": "20260820",
+      "ultMov": "Decurso de Prazo",
+      "ultMovData": "2026-09-28",
+      "transito": false,
+      "frentes": [],
+      "trilha": "Outros",
+      "prioridade": false,
+      "fase": "Conhecimento",
+      "score": 44,
+      "stale": true
+    },
+    {
       "numero": "60249631420258090051",
       "numeroFmt": "6024963-14.2025.8.09.0051",
       "tribunal": "TJGO",
@@ -11745,7 +11820,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "58125911720258090051",
@@ -11774,7 +11850,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "55979942720258090051",
@@ -11803,7 +11880,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "55108103320258090051",
@@ -11832,7 +11910,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "52236439620258090168",
@@ -11861,7 +11940,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "51231622320258090105",
@@ -11891,7 +11971,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "50284749720258090128",
@@ -11920,7 +12001,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 42
+      "score": 42,
+      "stale": true
     },
     {
       "numero": "59846846720248090100",
@@ -11950,7 +12032,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 40
+      "score": 40,
+      "stale": true
     },
     {
       "numero": "58241596420248090051",
@@ -11979,7 +12062,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 40
+      "score": 40,
+      "stale": true
     },
     {
       "numero": "56823773820238090105",
@@ -12008,7 +12092,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 38
+      "score": 38,
+      "stale": true
     },
     {
       "numero": "56318884420228090036",
@@ -12038,7 +12123,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 36
+      "score": 36,
+      "stale": true
     },
     {
       "numero": "55901867320228090051",
@@ -12067,7 +12153,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 36
+      "score": 36,
+      "stale": true
     },
     {
       "numero": "50942599620228090035",
@@ -12096,7 +12183,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 36
+      "score": 36,
+      "stale": true
     },
     {
       "numero": "55011340320218090051",
@@ -12125,7 +12213,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 34
+      "score": 34,
+      "stale": true
     },
     {
       "numero": "50926613720218090005",
@@ -12156,7 +12245,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 34
+      "score": 34,
+      "stale": true
     },
     {
       "numero": "51935525920208090051",
@@ -12185,7 +12275,8 @@
       "trilha": "Consumidor",
       "prioridade": false,
       "fase": "Conhecimento",
-      "score": 32
+      "score": 32,
+      "stale": true
     }
   ]
 }
