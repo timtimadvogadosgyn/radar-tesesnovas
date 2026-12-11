@@ -15,7 +15,7 @@ const CONFIG = {
   // Chave pública do DataJud. MUDA de tempos em tempos.
   // Se der erro 401, pegue a nova em:
   //   http://datajud-wiki.cnj.jus.br/api-publica/acesso/
-  API_KEY: "cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw==",
+  API_KEY: "TXpyMllLSUJIOW84aDU4bldtY2M6ZnQxaTN0WkxRcENaanQzWU9aRGw2dw==",
 
   // Tribunais consultados. Acrescente "trf1" p/ servidores federais (1ª Região = GO e TO).
   TRIBUNAIS: ["tjgo", "tjto", "trf1"],
