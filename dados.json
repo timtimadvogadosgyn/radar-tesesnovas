@@ -1,24 +1,24 @@
 {
   "meta": {
-    "geradoEm": "30/12/2026, 11:16:08",
-    "total": 1924,
-    "prioritarios": 1109,
+    "geradoEm": "31/12/2026, 11:11:46",
+    "total": 1941,
+    "prioritarios": 1126,
     "tribunaisVazios": [],
     "porTribunal": {
-      "TJGO": 986,
+      "TJGO": 1003,
       "TRF1": 293,
       "TJTO": 645
     },
     "porTrilha": {
       "Consórcio": 316,
       "Servidores federais": 227,
-      "Servidores estaduais": 566,
+      "Servidores estaduais": 583,
       "Consumidor": 150,
       "Seguros": 597,
       "Outros": 68
     },
     "porFase": {
-      "Execução (coletiva)": 1039,
+      "Execução (coletiva)": 1056,
       "Conhecimento": 881,
       "Execução (individual)": 4
     }
@@ -5961,6 +5961,36 @@
       "score": 414
     },
     {
+      "numero": "59838331020268090051",
+      "numeroFmt": "5983833-10.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "30/09/2026",
+      "ajuizadoSort": "20260930",
+      "ultMov": "Documento",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59838270320268090051",
       "numeroFmt": "5983827-03.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -5979,6 +6009,36 @@
       "ajuizadoBR": "30/09/2026",
       "ajuizadoSort": "20260930",
       "ultMov": "Conclusão",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59837915820268090051",
+      "numeroFmt": "5983791-58.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "4ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "30/09/2026",
+      "ajuizadoSort": "20260930",
+      "ultMov": "Documento",
       "ultMovData": "2026-09-30",
       "transito": false,
       "frentes": [
@@ -6100,6 +6160,36 @@
       "ajuizadoSort": "20260930",
       "ultMov": "Conclusão",
       "ultMovData": "2026-10-20",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59836763720268090051",
+      "numeroFmt": "5983676-37.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "30/09/2026",
+      "ajuizadoSort": "20260930",
+      "ultMov": "Documento",
+      "ultMovData": "2026-09-30",
       "transito": false,
       "frentes": [
         "servidores"
@@ -6375,6 +6465,36 @@
       "score": 414
     },
     {
+      "numero": "59827721720268090051",
+      "numeroFmt": "5982772-17.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59826950820268090051",
       "numeroFmt": "5982695-08.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -6453,6 +6573,35 @@
       "ajuizadoSort": "20260929",
       "ultMov": "Confirmada",
       "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59823053820268090051",
+      "numeroFmt": "5982305-38.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15161,
+      "classe": "Cumprimento Provisório de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial"
+      ],
+      "assuntosTxt": "Piso Salarial",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-10-27",
       "transito": false,
       "frentes": [
         "servidores"
@@ -6583,6 +6732,64 @@
       "score": 414
     },
     {
+      "numero": "59816359720268090051",
+      "numeroFmt": "5981635-97.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59815212220268090064",
+      "numeroFmt": "5981521-22.2026.8.09.0064",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Obrigação de Fazer / Não Fazer"
+      ],
+      "assuntosTxt": "Obrigação de Fazer / Não Fazer",
+      "orgao": "Vara Cível",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59815138420268090051",
       "numeroFmt": "5981513-84.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -6613,6 +6820,36 @@
       "score": 414
     },
     {
+      "numero": "59814072520268090051",
+      "numeroFmt": "5981407-25.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "4ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59813795720268090051",
       "numeroFmt": "5981379-57.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -6631,6 +6868,36 @@
       "ajuizadoBR": "29/09/2026",
       "ajuizadoSort": "20260929",
       "ultMov": "Conclusão",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59813431520268090051",
+      "numeroFmt": "5981343-15.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
       "ultMovData": "2026-09-30",
       "transito": false,
       "frentes": [
@@ -6909,6 +7176,36 @@
       "score": 414
     },
     {
+      "numero": "59808409120268090051",
+      "numeroFmt": "5980840-91.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "4ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59807932020268090051",
       "numeroFmt": "5980793-20.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -7028,6 +7325,36 @@
       "score": 414
     },
     {
+      "numero": "59807464620268090051",
+      "numeroFmt": "5980746-46.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "4ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
+      "ultMovData": "2026-10-29",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59807118620268090051",
       "numeroFmt": "5980711-86.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -7078,6 +7405,36 @@
       "ajuizadoBR": "29/09/2026",
       "ajuizadoSort": "20260929",
       "ultMov": "Confirmada",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59807248520268090051",
+      "numeroFmt": "5980724-85.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
       "ultMovData": "2026-09-30",
       "transito": false,
       "frentes": [
@@ -7449,6 +7806,35 @@
       "score": 414
     },
     {
+      "numero": "59793226620268090051",
+      "numeroFmt": "5979322-66.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial"
+      ],
+      "assuntosTxt": "Piso Salarial",
+      "orgao": "2ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Incompetência",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59792091520268090051",
       "numeroFmt": "5979209-15.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -7509,6 +7895,36 @@
       "score": 414
     },
     {
+      "numero": "59791999120268090011",
+      "numeroFmt": "5979199-91.2026.8.09.0011",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Tutela de Urgência",
+        "Cabimento / Interesse Processual "
+      ],
+      "assuntosTxt": "Tutela de Urgência; Cabimento / Interesse Processual ",
+      "orgao": "Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Documento",
+      "ultMovData": "2026-09-29",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59791737020268090051",
       "numeroFmt": "5979173-70.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -7529,6 +7945,36 @@
       "ajuizadoSort": "20260929",
       "ultMov": "Conclusão",
       "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59791529420268090051",
+      "numeroFmt": "5979152-94.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15161,
+      "classe": "Cumprimento Provisório de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Conclusão",
+      "ultMovData": "2026-10-21",
       "transito": false,
       "frentes": [
         "servidores"
@@ -7870,6 +8316,36 @@
       "score": 414
     },
     {
+      "numero": "59784557320268090051",
+      "numeroFmt": "5978455-73.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "4ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
+      "ultMovData": "2026-09-30",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
       "numero": "59784366720268090051",
       "numeroFmt": "5978436-67.2026.8.09.0051",
       "tribunal": "TJGO",
@@ -7919,6 +8395,36 @@
       "ajuizadoSort": "20260929",
       "ultMov": "Conclusão",
       "ultMovData": "2026-10-27",
+      "transito": false,
+      "frentes": [
+        "servidores"
+      ],
+      "trilha": "Servidores estaduais",
+      "prioridade": true,
+      "fase": "Execução (coletiva)",
+      "score": 414
+    },
+    {
+      "numero": "59783968520268090051",
+      "numeroFmt": "5978396-85.2026.8.09.0051",
+      "tribunal": "TJGO",
+      "tribunalLabel": "Goiás · TJGO",
+      "uf": "GO",
+      "justica": "Estadual",
+      "grau": "G1",
+      "classeCod": 15160,
+      "classe": "Cumprimento de Sentença de Ações Coletivas",
+      "assuntos": [
+        "Piso Salarial",
+        "Fazenda Pública"
+      ],
+      "assuntosTxt": "Piso Salarial; Fazenda Pública",
+      "orgao": "8ª Vara da Fazenda Pública Estadual",
+      "sistema": "Eproc",
+      "ajuizadoBR": "29/09/2026",
+      "ajuizadoSort": "20260929",
+      "ultMov": "Confirmada",
+      "ultMovData": "2026-09-30",
       "transito": false,
       "frentes": [
         "servidores"
